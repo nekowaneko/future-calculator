@@ -1,5 +1,5 @@
 {
- "updated": "2026/12/04 18:55",
+ "updated": "2026/12/05 11:21",
  "source": "https://www.yuantafutures.com.tw/margin_02",
  "count": 213,
  "products": [
@@ -351,8 +351,8 @@
    "name": "活牛",
    "curr": "USD",
    "tick": 400,
-   "im": 3300,
-   "mm": 3000
+   "im": 3080,
+   "mm": 2800
   },
   {
    "group": "芝商所 CME",
